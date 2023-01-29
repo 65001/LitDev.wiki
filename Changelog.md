@@ -938,42 +938,42 @@ Debug window can be resized
 LDFile
 PrintFile method added
 
-Version 1.0.0.52
+# Version 1.0.0.52
 LDEmail
 SSL property option added
 
-Version 1.0.0.51
+# Version 1.0.0.51
 LDControls
 Right Click Context menu added for any shape or control
 
-Version 1.0.0.50
+# Version 1.0.0.50
 LDDialogs
 Right click dropdown menu option added
 
-Version 1.0.0.49
+# Version 1.0.0.49
 LD3DView
 More methods added, AddSphere, AddTube, ReverseNormals
 
-Version 1.0.0.48
+# Version 1.0.0.48
 LD3DView
 Performance improvements (some camera controls for this)
 LoadModel (*.3ds) files added
 LDShapes
 AddStar and AddRegularPolygon shape methods added
 
-Version 1.0.0.47
+# Version 1.0.0.47
 LD3DView
 Some improvements including animations
 
-Version 1.0.0.46
+# Version 1.0.0.46
 LD3Dview
 Some improvemts and new methods
 
-Version 1.0.0.45
+# Version 1.0.0.45
 LD3DView
 A start at a 3D set of methods
 
-Version 1.0.0.44
+# Version 1.0.0.44
 LDScrollBars
 Create scrollbars for the GraphicsWindow
 Methods to control the scrollbars allowing a scrolling game to be made
@@ -983,20 +983,20 @@ LDShapes
 Linear and radial gradient methods for shapes, drawings and background
 BackgroundImage method to set the background added
 
-Version 1.0.0.43
+# Version 1.0.0.43
 LDUtilities
 AddScrollBars method added for the GraphicsWindow
 
-Version 1.0.0.42
+# Version 1.0.0.42
 LDCall
 Call Subs as functions with arguments
 
-Version 1.0.0.41
+# Version 1.0.0.41
 LDDialogs
 Font dialog added
 Colours dialog moved here from LDColours
 
-Version 1.0.0.40
+# Version 1.0.0.40
 LDControls
 Controls methods (RichTextBox and TreeView) moved here from LDDialogs
 WebBrowser, ListBox, ComboBox and CheckBox objects added
@@ -1006,20 +1006,20 @@ HighScore method move here
 LDShapes
 SetSize method added
 
-Version 1.0.0.39
+# Version 1.0.0.39
 LDDialogs
 SelectTreeView method added
 A currently selected node also registers selection event when it is clicked
 LDHighScore
 Simple high score web method
 
-Version 1.0.0.38
+# Version 1.0.0.38
 LDDialogs
 RichTextBox methods improved
 LDArray
 Search, Load and Save methods added
 
-Version 1.0.0.37
+# Version 1.0.0.37
 LDWeather
 Depreciated
 LDMath
@@ -1029,39 +1029,39 @@ RichTextBox method added
 LDUtilities
 FontList method added
 
-Version 1.0.0.36
+# Version 1.0.0.36
 LDUtilities
 Zip method extended
 
-Version 1.0.0.35
+# Version 1.0.0.35
 LDDialogs
 Collapse and expand treeview nodes method added
 
-Version 1.0.0.34
+# Version 1.0.0.34
 LDProcess
 Arguments added to Start method
 LDUtilities
 Zip compression methods added
 
-Version 1.0.0.33
+# Version 1.0.0.33
 LDUtilities
 GWStyle property added
 LDDialogs
 TreeView and associated events added
 
-Version 1.0.0.32
+# Version 1.0.0.32
 LDGraph
 Possible end points not plotting bug fixed
 
-Version 1.0.0.31
+# Version 1.0.0.31
 LDWindows
 Activated event and Active property addded
 
-Version 1.0.0.30
+# Version 1.0.0.30
 LDWindows
 Create multiple GraphicsWindows
 
-Version 1.0.0.29
+# Version 1.0.0.29
 LDMail
 Email sending method
 LDImage
@@ -1069,19 +1069,19 @@ Add and Multiply methods bug fixed
 Image statistics combined into one method
 Histogram method added
 
-Version 1.0.0.28
+# Version 1.0.0.28
 LDWebCam
 SnapshotToImageList method added
 LDImage
 ImageList image manipulation methods
 
-Version 1.0.0.27
+# Version 1.0.0.27
 LDArray
 SortIndex bugfix for null values
 LDWebCam
 SnapshotToFile bug fixed
 
-Version 1.0.0.26
+# Version 1.0.0.26
 LDArray
 SortIndex method added
 LDWeather
@@ -1089,11 +1089,11 @@ Web based weather report data added
 LDCommPort
 DataReceived event added
 
-Version 1.0.0.25
+# Version 1.0.0.25
 LDSpeech
 Speech recognition added
 
-Version 1.0.0.24
+# Version 1.0.0.24
 LDArray & LDMatrix
 More methods added and some internal code optimised
 LDUtilities
@@ -1102,61 +1102,61 @@ LDShapes
 GetAllShapesAt method added
 Overlap method for ellipse and rectangle combinations added
 
-Version 1.0.0.23
+# Version 1.0.0.23
 LDDialogs
 OpenFile and SaveFile dialogs added
 LDMatrix
 Matrix methods, for example to solve linear equations
 
-Version 1.0.0.22
+# Version 1.0.0.22
 LDArray
 Sorting method added
 
-Version 1.0.0.21
+# Version 1.0.0.21
 LDPhysics
 Velocity Threshold setting added
 
-Version 1.0.0.20
+# Version 1.0.0.20
 LDPhysics
 SetDamping method added
 
-Version 1.0.0.19
+# Version 1.0.0.19
 LDMusic
 Instrument name can be obtained from its number
 
-Version 1.0.0.18
+# Version 1.0.0.18
 LDDialogs
 Calendar uses MS visual styles if available (better calendar, but no colours)
 LDMusic
 Extends Sounds.PlayMusic to include additional instruments
 Notes can also be played synchronously (chords)
 
-Version 1.0.0.17
+# Version 1.0.0.17
 LDShapes
 AnimationPause and AnimationResume methods added
 LDProcess
 Process list indexed by ID rather than name
 
-Version 1.0.0.16
+# Version 1.0.0.16
 LDWebCam
 More effects added
 LDShapes
 Add or change an image on a button or image shape
 Add an animated gif or tiled image
 
-Version 1.0.0.15
+# Version 1.0.0.15
 LDWebCam
 A webcam object for the GraphicsWindow, including a picture taking function
 
-Version 1.0.0.14
+# Version 1.0.0.14
 LDDebug
 Variables may be changed during a debug session
 
-Version 1.0.0.13
+# Version 1.0.0.13
 LDDebug
 A basic debugging tool
 
-Version 1.0.0.12
+# Version 1.0.0.12
 LDColours
 Methods to convert between HSL and RGB
 Method to set colour opacity
@@ -1169,7 +1169,7 @@ Tooltips
 LDEvents
 File change event
 
-Version 1.0.0.11
+# Version 1.0.0.11
 LDSort
 Methods to sort arrays by index or value
 Sorting by number and character strings
